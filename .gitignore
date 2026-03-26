@@ -1,0 +1,60 @@
+# =========================
+# WordPress Theme .gitignore
+# =========================
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor / IDE files
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+.idea/
+.vscode/
+*.code-workspace
+*.iml
+
+# Node / Build tools (if added later)
+node_modules/
+package-lock.json
+yarn.lock
+dist/
+build/
+
+# Environment & secrets 
+.env
+.env.*
+*.env
+wp-config.php
+wp-config-local.php
+
+# Logs
+*.log
+error_log
+debug.log
+
+# Compiled / cached files
+*.cache
+*.tmp
+*.bak
+*.orig
+
+# Local WP / DevKinsta / other local dev
+/local-*.json
+
+# Compressed archives
+*.zip
+*.tar.gz
+*.rar
+
+# Sass / LESS compiled output (commit source, not output)
+*.css.map
+*.sass-cache/
